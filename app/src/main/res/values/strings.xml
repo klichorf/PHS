@@ -1,3 +1,37 @@
 <resources>
     <string name="app_name">ph</string>
+    <string name="saldo_pendiente">Saldo pendiente</string>
+    <string name="valor_saldo">$120.000</string>
+    <string name="gestion_residencial">Gestión Residencial</string>
+    <string name="gestión_financiera">Gestión financiera</string>
+    <string name="bienvenido">Gestión Financiera</string>
+    <string name="solicitudes_quejas">Solicitudes y quejas</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="correo_electronico">Correo electrónico</string>
+    <string name="contrasena">Contraseña</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="pagos" />
+    <string name="solicitudes" />
+    <string name="inicio" />
+    <string name="gesti_n_residencial">Gestión Residencial</string>
+    <!-- App -->
+
+
+    <!-- Menú Drawer -->
+    <string name="menu_saldos_pendientes">Saldos Pendientes</string>
+    <string name="menu_gestion_arrendatarios">Gestión de Arrendatarios</string>
+    <string name="menu_vehiculos">Vehículos</string>
+    <string name="menu_mascotas">Mascotas</string>
+    <string name="menu_parqueaderos">Parqueaderos</string>
+    <string name="menu_configuracion">Configuración</string>
+    <string name="menu_cerrar_sesion">Cerrar Sesión</string>
+
+    <!-- Header Drawer -->
+    <string name="propietario">Propietario</string>
+    <string name="usuario_info">Usuario - Torre N - Apto N</string>
+    <string name="jorge_leonardo_rodriguez">JORGE LEONARDO RODRIGUEZ</string>
+    <string name="torre_21_apto_301">Torre 21 - Apto 301</string>
+
+
 </resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="navigationView" type="id" />
+    <item name="topAppBar" type="id" />
+    <item name="fragmentContainer" type="id" />
+    <item name="drawerLayout" type="id" />
+    <item name="txtUsuarioInfo" type="id" />
+    <item name="txtPropietario" type="id" />
+    <item name="bottomNav" type="id" />
+</resources>

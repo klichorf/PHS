@@ -1,0 +1,37 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_saldos"
+        android:title="@string/menu_saldos_pendientes"
+        android:icon="@drawable/ic_warning"/>
+
+    <item
+        android:id="@+id/nav_arrendatarios"
+        android:title="@string/menu_gestion_arrendatarios"
+        android:icon="@drawable/ic_people"/>
+
+    <item
+        android:id="@+id/nav_vehiculos"
+        android:title="@string/menu_vehiculos"
+        android:icon="@drawable/ic_car"/>
+
+    <item
+        android:id="@+id/nav_mascotas"
+        android:title="@string/menu_mascotas"
+        android:icon="@drawable/ic_pet"/>
+
+    <item
+        android:id="@+id/nav_parqueaderos"
+        android:title="@string/menu_parqueaderos"
+        android:icon="@drawable/ic_parking"/>
+
+    <item
+        android:id="@+id/nav_config"
+        android:title="@string/menu_configuracion"
+        android:icon="@drawable/ic_settings"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="@string/menu_cerrar_sesion"
+        android:icon="@drawable/ic_logout"/>
+</menu>

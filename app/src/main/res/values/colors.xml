@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="verde_principal">#0A215C</color>
+    <color name="verde_secundario">#237A4B</color>
+
+    <!-- Neutrales -->
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris_fondo">#F3F5F6</color>
+    <color name="gris_texto">#666666</color>
+
+    <!-- Estados -->
+    <color name="danger">#D9D24F</color>
+    <color name="success">#28A745</color>
+
+    <!-- Material helpers -->
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#111111</color>
+
 </resources>
